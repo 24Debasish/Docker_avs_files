@@ -1,0 +1,4 @@
+docker inspect <container>
+docker inspect --format '{{.NetworkSettings.IPAddress}}' <container>
+docker inspect --format '{{.State.Running}}' <container>
+docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' <container>
