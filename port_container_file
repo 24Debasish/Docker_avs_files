@@ -1,0 +1,2 @@
+docker port <container>
+docker port <container> 80
