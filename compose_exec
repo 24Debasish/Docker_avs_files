@@ -1,0 +1,2 @@
+docker compose exec <service> <command>
+docker compose exec -it <service> /bin/bash
