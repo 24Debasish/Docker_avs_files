@@ -1,0 +1,2 @@
+docker network ls
+docker network ls --filter "driver=bridge"
