@@ -1,0 +1,3 @@
+docker cp <file> <container>:<path>       # Copy to container
+docker cp <container>:<path> <file>       # Copy from container
+docker cp <container>:/path/file.txt .    # Copy from container to current dir
