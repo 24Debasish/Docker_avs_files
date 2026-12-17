@@ -1,0 +1,2 @@
+docker network rm <network>
+docker network prune    # Remove all unused networks
