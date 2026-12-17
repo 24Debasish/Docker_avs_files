@@ -1,0 +1,7 @@
+docker ps
+docker ps -a
+docker ps -q
+docker ps --filter "status=exited"
+docker ps --filter "name=web"
+docker ps --format "table {{.ID}}\t{{.Names}}\t{{.Status}}"
+docker ps --size
