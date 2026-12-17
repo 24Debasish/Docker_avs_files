@@ -1,0 +1,5 @@
+docker images
+docker images -a
+docker images -q
+docker images --filter "dangling=true"
+docker images --format "table {{.Repository}}\t{{.Tag}}\t{{.Size}}"
