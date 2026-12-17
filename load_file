@@ -1,0 +1,4 @@
+docker save -o <file.tar> <image>  # Save image to tar
+docker save <image> | gzip > <file.tar.gz>  # Save with compression
+docker load -i <file.tar>          # Load image from tar
+docker load < <file.tar.gz>        # Load compressed image
