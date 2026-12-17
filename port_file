@@ -1,0 +1,2 @@
+docker export <container> -o <file.tar>  # Export container filesystem
+docker import <file.tar> <image>:<tag>   # Import as image
