@@ -1,0 +1,2 @@
+docker top <container>
+docker top <container> -ef    # Arguments to ps
