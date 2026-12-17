@@ -1,0 +1,5 @@
+docker logs <container>
+docker logs -f <container>
+docker logs --tail 100 <container>
+docker logs --since 1h <container>
+docker logs -t <container>
