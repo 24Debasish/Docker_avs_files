@@ -1,0 +1,4 @@
+docker rmi <image>                 # Remove image
+docker rmi -f <image>              # Force remove
+docker rmi $(docker images -q)     # Remove all images
+docker rmi $(docker images -f "dangling=true" -q)  # Remove dangling images
