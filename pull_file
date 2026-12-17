@@ -1,0 +1,4 @@
+docker pull <image>:<tag>
+docker pull nginx:latest
+docker pull ubuntu:22.04
+docker pull -a <image>             # Pull all tagged images
