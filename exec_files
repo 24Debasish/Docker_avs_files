@@ -1,0 +1,5 @@
+docker exec -it <container> /bin/bash
+docker exec -it <container> /bin/sh
+docker exec <container> ls -la
+docker exec -d <container> command
+docker exec -e VAR=value <container> env
