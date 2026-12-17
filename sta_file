@@ -1,0 +1,8 @@
+docker start <container>           # Start stopped container
+docker stop <container>            # Gracefully stop container (SIGTERM, then SIGKILL after timeout)
+docker stop -t 10 <container>      # Stop with 10 second timeout
+docker restart <container>         # Restart container
+docker kill <container>            # Immediately kill container (SIGKILL)
+docker kill -s SIGINT <container>  # Send specific signal
+docker pause <container>           # Pause all processes
+docker unpause <container>         # Resume paused container
