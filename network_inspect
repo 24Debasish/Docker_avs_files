@@ -1,0 +1,2 @@
+docker network inspect <network>
+docker network inspect --format '{{.Scope}}' <network>
