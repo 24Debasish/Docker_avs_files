@@ -1,0 +1,2 @@
+docker push <registry>/<image>:<tag>
+docker push myregistry.io/myapp:1.0
