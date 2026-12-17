@@ -1,0 +1,2 @@
+docker tag <source_image>:<tag> <target_image>:<tag>
+docker tag myapp:1.0 myregistry.io/myapp:latest
