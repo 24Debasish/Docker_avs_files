@@ -1,0 +1,6 @@
+docker run --rm \
+  -v /var/run/docker.sock:/var/run/docker.sock \
+  -v $(pwd):/app \
+  -w /app \
+  docker:latest \
+  docker build -t myapp:test .
