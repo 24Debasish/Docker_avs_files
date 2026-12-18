@@ -1,0 +1,7 @@
+docker volume ls
+docker volume ls --filter "dangling=true"
+docker volume inspect <volume>
+docker volume rm <volume>
+docker volume rm -f <volume>    # Force remove (force removes if used by containers)
+  docker volume prune
+docker volume prune -a    # Remove all unused volumes
