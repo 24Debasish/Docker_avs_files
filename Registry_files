@@ -1,0 +1,9 @@
+docker login
+docker login -u <username> <registry>
+docker login docker.io
+docker login ghcr.io
+docker logout
+docker logout <registry>
+docker search <term>
+docker search --limit 10 nginx
+docker search --stars 5 nginx
