@@ -1,0 +1,2 @@
+docker volume create <name>
+docker volume create --driver local --opt device=/path myvolume
