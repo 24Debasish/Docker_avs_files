@@ -1,0 +1,30 @@
+docker stop $(docker ps -aq) && \
+docker rm $(docker ps -aq) && \
+docker rmi $(docker images -q)
+docker rm -f $(docker ps -aq)
+docker rmi -f $(docker images -q)
+docker system prune -af --volumes
+  docker stats --no-stream --format "table 
+{{.Container}}\t{{.CPUPerc}}\t{{.MemUsage}}\t{{.NetIO}}"
+  docker ps -a --filter "name=mycontainer" --format "{{.ID}}"
+  docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' 
+  <container>
+  docker run --rm --volumes-from <container> -v $(pwd):/backup ubuntu tar cvf /backup/backup.tar /path/in/container
+  docker run -d --name limited --cpus 1.5 --memory 512m --memory-swap 1g nginx
+docker run -d \
+  --name app \
+  --restart unless-stopped \
+  --log-driver=syslog \
+  --log-opt syslog-address=udp://logs.example.com:514 \
+  -m 1g \
+  --cpus 2 \
+  -p 80:8080 \
+  myapp:latest
+  docker run -it --rm \
+  --name dev \
+  -v $(pwd):/app \
+  -w /app \
+  -p 3000:3000 \
+  -e NODE_ENV=development \
+  node:18 \
+  /bin/bash
