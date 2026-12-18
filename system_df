@@ -1,0 +1,9 @@
+docker system df
+docker system df -v    # Verbose output
+docker system prune
+docker system prune -a
+docker system prune -a --volumes
+docker system prune -af
+docker system events
+docker system events --since 1h
+docker system info
